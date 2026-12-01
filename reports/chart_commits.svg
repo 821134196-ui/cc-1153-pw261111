@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="sans-serif">
+<rect width="760" height="360" fill="white"/>
+<text x="380.0" y="28" text-anchor="middle" font-size="17" font-weight="bold">Directory commits (durable steps / fsync count proxy)</text>
+<line x1="64" y1="312" x2="736" y2="312" stroke="#374151" stroke-width="1.5"/><line x1="64" y1="312" x2="64" y2="312" stroke="#374151" stroke-width="1.5"/>
+<line x1="64" y1="312.0" x2="736" y2="312.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="56" y="316.0" text-anchor="end" font-size="11" fill="#4b5563">0</text>
+<line x1="64" y1="250.0" x2="736" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="56" y="254.0" text-anchor="end" font-size="11" fill="#4b5563">450</text>
+<line x1="64" y1="188.0" x2="736" y2="188.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="56" y="192.0" text-anchor="end" font-size="11" fill="#4b5563">899</text>
+<line x1="64" y1="126.0" x2="736" y2="126.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="56" y="130.0" text-anchor="end" font-size="11" fill="#4b5563">1349</text>
+<line x1="64" y1="64.0" x2="736" y2="64.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="56" y="68.0" text-anchor="end" font-size="11" fill="#4b5563">1799</text>
+<text transform="translate(20,180.0) rotate(-90)" text-anchor="middle" font-size="12" fill="#374151">commits</text>
+<text x="169.3" y="330" text-anchor="middle" font-size="12" fill="#374151">skew 0.0</text>
+<rect x="113.2" y="154.7" width="63.2" height="157.3" fill="#2563eb" opacity="0.85"/>
+<text x="144.8" y="149.7" text-anchor="middle" font-size="10" fill="#111827">1141</text>
+<rect x="183.4" y="96.3" width="63.2" height="215.7" fill="#dc2626" opacity="0.85"/>
+<text x="215.0" y="91.3" text-anchor="middle" font-size="10" fill="#111827">1564</text>
+<text x="380.0" y="330" text-anchor="middle" font-size="12" fill="#374151">skew 0.6</text>
+<rect x="323.8" y="155.1" width="63.2" height="156.9" fill="#2563eb" opacity="0.85"/>
+<text x="355.4" y="150.1" text-anchor="middle" font-size="10" fill="#111827">1138</text>
+<rect x="394.0" y="97.0" width="63.2" height="215.0" fill="#dc2626" opacity="0.85"/>
+<text x="425.6" y="92.0" text-anchor="middle" font-size="10" fill="#111827">1559</text>
+<text x="590.7" y="330" text-anchor="middle" font-size="12" fill="#374151">skew 1.1</text>
+<rect x="534.5" y="155.9" width="63.2" height="156.1" fill="#2563eb" opacity="0.85"/>
+<text x="566.1" y="150.9" text-anchor="middle" font-size="10" fill="#111827">1132</text>
+<rect x="604.7" y="103.2" width="63.2" height="208.8" fill="#dc2626" opacity="0.85"/>
+<text x="636.3" y="98.2" text-anchor="middle" font-size="10" fill="#111827">1514</text>
+<rect x="560" y="44" width="14" height="14" fill="#2563eb"/>
+<text x="580" y="55" font-size="12">whole-bucket copy</text>
+<rect x="560" y="64" width="14" height="14" fill="#dc2626"/>
+<text x="580" y="75" font-size="12">segmented-bucket copy</text>
+</svg>

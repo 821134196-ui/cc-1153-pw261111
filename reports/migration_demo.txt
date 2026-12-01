@@ -1,0 +1,78 @@
+
+========================================================================
+BUCKET DIRECTORY BEFORE ANY SPLIT
+========================================================================
+global depth = 0, directory slots = 1
+  slot   0 -> STABLE   bucket L0 page 238 v242 depth 0
+
+========================================================================
+SPLIT STARTED: directory now carries SPLITTING + TARGET entries
+========================================================================
+global depth = 1, directory slots = 2
+  slot   0 -> SPLITTING bucket L0 page 238 v242 (depth 0), target L1 page 239, cursor 0/107 (0%), old slots [0] new slots [1]
+  slot   1 -> TARGET   bucket L1 page 239 v1 depth 1
+
+migration progress: [{'logical': 0, 'target': 1, 'cursor': 0, 'total': 107, 'pending': 38, 'scan_progress': 0.0, 'old_slots': [0], 'new_slots': [1]}]
+
+-- segment 1: cursor 6/107, pending target records=35, scan  5.6%
+   hot key authority -> bucket L1 page 241, stale copies=1
+
+-- segment 2: cursor 12/107, pending target records=33, scan 11.2%
+   hot key authority -> bucket L1 page 242, stale copies=1
+
+-- segment 3: cursor 18/107, pending target records=30, scan 16.8%
+   hot key authority -> bucket L1 page 243, stale copies=1
+
+-- segment 4: cursor 24/107, pending target records=29, scan 22.4%
+   hot key authority -> bucket L1 page 244, stale copies=1
+
+-- segment 5: cursor 30/107, pending target records=24, scan 28.0%
+   hot key authority -> bucket L1 page 245, stale copies=1
+
+-- segment 6: cursor 36/107, pending target records=20, scan 33.6%
+   hot key authority -> bucket L1 page 246, stale copies=1
+
+-- segment 7: cursor 42/107, pending target records=17, scan 39.3%
+   hot key authority -> bucket L1 page 247, stale copies=1
+
+-- segment 8: cursor 48/107, pending target records=15, scan 44.9%
+   hot key authority -> bucket L1 page 248, stale copies=1
+
+-- segment 9: cursor 54/107, pending target records=11, scan 50.5%
+   hot key authority -> bucket L1 page 249, stale copies=1
+
+-- segment 10: cursor 60/107, pending target records=9, scan 56.1%
+   hot key authority -> bucket L1 page 250, stale copies=1
+
+-- segment 11: cursor 66/107, pending target records=7, scan 61.7%
+   hot key authority -> bucket L1 page 251, stale copies=1
+
+-- segment 12: cursor 72/107, pending target records=5, scan 67.3%
+   hot key authority -> bucket L1 page 252, stale copies=1
+
+-- segment 13: cursor 78/107, pending target records=3, scan 72.9%
+   hot key authority -> bucket L1 page 253, stale copies=1
+
+-- segment 14: cursor 84/107, pending target records=2, scan 78.5%
+   hot key authority -> bucket L1 page 254, stale copies=1
+
+-- segment 15: cursor 90/107, pending target records=1, scan 84.1%
+   hot key authority -> bucket L1 page 255, stale copies=1
+
+-- segment 16: cursor 96/107, pending target records=1, scan 89.7%
+   hot key authority -> bucket L1 page 240, stale copies=1
+
+-- segment 17: cursor 102/107, pending target records=0, scan 95.3%
+   hot key authority -> bucket L1 page 256, stale copies=1
+
+========================================================================
+SPLIT FINALIZED: all entries STABLE again, depths incremented
+========================================================================
+global depth = 1, directory slots = 2
+  slot   0 -> STABLE   bucket L0 page 255 v243 depth 1
+  slot   1 -> STABLE   bucket L1 page 256 v34 depth 1
+
+========================================================================
+REFERENCE CHECK: 80 live keys, 0 mismatches
+========================================================================
+data pages=257, data bytes written=1134592, directory commits=279

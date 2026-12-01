@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="sans-serif">
+<rect width="760" height="360" fill="white"/>
+<text x="380.0" y="28" text-anchor="middle" font-size="17" font-weight="bold">Pending target records per step, first split (skew=1.1)</text>
+<line x1="64" y1="312" x2="736" y2="312" stroke="#374151" stroke-width="1.5"/><line x1="64" y1="312" x2="64" y2="312" stroke="#374151" stroke-width="1.5"/>
+<line x1="64" y1="312.0" x2="736" y2="312.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="56" y="316.0" text-anchor="end" font-size="11" fill="#4b5563">0</text>
+<line x1="64" y1="250.0" x2="736" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="56" y="254.0" text-anchor="end" font-size="11" fill="#4b5563">5</text>
+<line x1="64" y1="188.0" x2="736" y2="188.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="56" y="192.0" text-anchor="end" font-size="11" fill="#4b5563">10</text>
+<line x1="64" y1="126.0" x2="736" y2="126.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="56" y="130.0" text-anchor="end" font-size="11" fill="#4b5563">16</text>
+<line x1="64" y1="64.0" x2="736" y2="64.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="56" y="68.0" text-anchor="end" font-size="11" fill="#4b5563">21</text>
+<text x="380.0" y="342" text-anchor="middle" font-size="12" fill="#374151">migration step</text>
+<text transform="translate(20,180.0) rotate(-90)" text-anchor="middle" font-size="12" fill="#374151">records pending in target</text>
+<polyline points="64.0,312.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="64.0" cy="312.0" r="3" fill="#2563eb"/>
+<polyline points="64.0,86.5 116.7,110.3 169.3,110.3 222.0,134.0 274.7,169.6 327.3,169.6 380.0,193.3 432.7,157.7 485.3,157.7 538.0,157.7 590.7,181.5 643.3,205.2 696.0,312.0" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="64.0" cy="86.5" r="3" fill="#dc2626"/>
+<circle cx="116.7" cy="110.3" r="3" fill="#dc2626"/>
+<circle cx="169.3" cy="110.3" r="3" fill="#dc2626"/>
+<circle cx="222.0" cy="134.0" r="3" fill="#dc2626"/>
+<circle cx="274.7" cy="169.6" r="3" fill="#dc2626"/>
+<circle cx="327.3" cy="169.6" r="3" fill="#dc2626"/>
+<circle cx="380.0" cy="193.3" r="3" fill="#dc2626"/>
+<circle cx="432.7" cy="157.7" r="3" fill="#dc2626"/>
+<circle cx="485.3" cy="157.7" r="3" fill="#dc2626"/>
+<circle cx="538.0" cy="157.7" r="3" fill="#dc2626"/>
+<circle cx="590.7" cy="181.5" r="3" fill="#dc2626"/>
+<circle cx="643.3" cy="205.2" r="3" fill="#dc2626"/>
+<circle cx="696.0" cy="312.0" r="3" fill="#dc2626"/>
+<rect x="560" y="44" width="14" height="14" fill="#2563eb"/>
+<text x="580" y="55" font-size="12">whole-bucket copy</text>
+<rect x="560" y="64" width="14" height="14" fill="#dc2626"/>
+<text x="580" y="75" font-size="12">segmented-bucket copy</text>
+</svg>
